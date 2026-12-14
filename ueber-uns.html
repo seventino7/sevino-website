@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sevino Über uns</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<nav class="top" aria-label="Hauptnavigation"><div class="wrap">
+<a class="logo" href="index.html"><img src="img/logo-weiss.png" alt="Sevino Startseite"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="links">Menü</button>
+<div class="links" id="links"><a href="website.html">Website</a>
+<div class="drop"><button type="button" aria-haspopup="true">Für wen ▾</button><div class="sub"><div><a href="physio.html">Physio und Ergo</a><a href="heilpraktiker.html">Heilpraktiker</a></div></div></div>
+<a href="preise.html">Festpreis</a><a href="ueber-uns.html" aria-current="page">Über uns</a></div>
+<a class="btn lime" href="#kontakt">Gespräch anfragen</a>
+</div></nav>
+<section class="band" id="wir" style="background:var(--card)"><div class="wrap about">
+<div class="ph"><span>Foto von Santino und Sevin folgt</span>
+<svg viewBox="0 0 400 420" aria-hidden="true"><circle cx="135" cy="95" r="50" fill="#092742"/><path d="M40 420c0-150 40-230 95-230s95 80 95 230z" fill="#092742"/><circle cx="275" cy="175" r="46" fill="#0f3150"/><path d="M185 420c0-110 40-160 90-160s90 50 90 160z" fill="#0f3150"/></svg></div>
+<div>
+<p class="over">Die Gründer von Sevino</p>
+<h2>Wer wir sind</h2>
+<p>Hallo, schön, dass du hier bist! Wir sind Santino und Sevin aus dem Rheinland und haben Sevino gemeinsam gegründet.</p>
+<p>Wir glauben, dass eine Website mehr sein sollte als eine digitale Visitenkarte. Sie sollte gefunden werden: bei Google und in den KI-Assistenten, die immer mehr Menschen um Rat fragen.</p>
+<p>Du leistest jeden Tag viel für deine Patienten und Kunden. Technik und Online-Kram sollten nicht noch obendrauf kommen. Genau das nehmen wir dir ab, zum festen Preis.</p>
+<p class="sig">Websites, die mehr können. Für Menschen, die anderes zu tun haben.</p>
+<div class="names"><div><b>Santino Hanné</b><span>Gründer</span></div><div><b>Sevin Hörz</b><span>Gründer</span></div></div>
+</div>
+</div></section><section class="band"><div class="wrap">
+<h2>Was du von uns erwarten kannst</h2>
+<div class="prom">
+<div><b>Persönlich</b><p>Bei uns gibt es kein Callcenter. Du sprichst mit einem von uns beiden.</p></div>
+<div><b>Verständlich</b><p>Wir erklären alles ohne Fachchinesisch. Versprochen.</p></div>
+<div><b>Ehrlich</b><p>Du bekommst einen festen Preis, bevor wir anfangen.</p></div>
+</div>
+<div class="rhein"><img src="img/sevino-bild-7.jpg" alt="Alter Hafen im Rheinland zur blauen Stunde"><div><h3>Aus dem Rheinland. Für Praxen vor Ort.</h3><p>Wir kommen gern bei dir vorbei, trinken einen Kaffee und schauen uns gemeinsam an, was deine Website für dich tun kann.</p><p class="hand">Wir freuen uns auf dich!<br>Santino &amp; Sevin</p></div></div>
+</div></section>
+<section class="band ctab" id="kontakt"><div class="wrap">
+<div><h2>Lass uns über deine Seite reden.</h2><p class="lead">Unverbindlich und kostenlos, vor Ort im Rheinland oder per Video. Die ersten fünf Pilotpraxen bekommen Sonderkonditionen.</p>
+<ul class="checks"><li>Wir schauen uns deine heutige Seite an</li><li>Du erfährst, wie du bei Google und in KI-Assistenten dastehst</li><li>Du bekommst einen Festpreis, bevor wir anfangen</li></ul></div>
+<form id="f" novalidate>
+<div class="row2"><label for="name">Name<input id="name" autocomplete="name" required></label><label for="praxis">Praxis<input id="praxis" autocomplete="organization"></label></div>
+<div class="row2"><label for="mail">E-Mail<input id="mail" type="email" autocomplete="email" required></label><label for="tel">Telefon<input id="tel" type="tel" autocomplete="tel"></label></div>
+<label for="paket">Interesse an<select id="paket"><option>Noch unsicher</option><option>Start</option><option>Praxis</option><option>Komplett</option></select></label>
+<label for="msg">Worum geht es dir?<textarea id="msg" placeholder="z. B. neue Website, besser gefunden werden"></textarea></label>
+<button class="btn lime" type="submit">Anfrage senden</button>
+<p class="ok" id="ok" role="status">Danke! Wir melden uns bei dir.</p>
+<p class="small">Vorschau: Das Formular ist noch nicht angebunden.</p>
+</form></div></section>
+<footer><div class="wrap"><img src="img/logo-weiss.png" alt="Sevino"><span>Websites, die mehr können. · Aus dem Rheinland</span><div class="fl"><a href="ueber-uns.html">Über uns</a><a href="helfer.html">Zusatz: Helfer</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div></div></footer>
+<script src="app.js"></script>
+</body></html>
